@@ -1,0 +1,2 @@
+Vercel deployment trigger for booking-input fix.
+Latest booking-input fix commit: 94523dd93702c7bb12e41e0945d759ef54fd0588
